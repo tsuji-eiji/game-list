@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>ゲーム一覧</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            margin: 0;
+            padding: 20px;
+        }
+        main {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #0f172a; /* 背景 */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #f8fafc; /* タイトル */
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        a {
+            color: #38bdf8; /* リンク */
+            text-decoration: none;
+        }
+        a:hover {
+            color: #22d3ee; /* ホバー */
+            text-decoration: underline;
+        }
+        p {
+            margin: 0;
+            font-weight: bold;
+        }
+        .game-list li {
+            background: #1e293b; /* カード */
+            color: white;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .game-list li p {
+            color: #a78bfa; /* 番号 */
+            padding: 5px;
+            cursor: pointer;
+        }
+        .sub-list {
+            display: none;
+        }
+        .sub-list li {
+            padding: 5px 0;
+            margin: 0 20px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>ゲーム一覧</h1>
+        <ul class="game-list">
+            <li>
+                <p>01.スライドパズル（15puzzle）</p>
+                <ul class="sub-list">
+                    <li><a href="15puzzle/15puzzle.html">ゲームページ</a></li>
+                    <li><a href="15puzzle/15puzzle-modified.html">修正ページ</a></li>
+                    <li><a href="15puzzle/15puzzle-challenge.html">チャレンジページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>02.神経衰弱（FlipCards）</p>
+                <ul class="sub-list">
+                    <li><a href="flipcards/flipcards.html">ゲームページ</a></li>
+                    <li><a href="flipcards/flipcards-challenge.html">チャレンジページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>03.荷物を運ぼう（CarryIt）</p>
+                <ul class="sub-list">
+                    <li><a href="carryit/carryit.html">ゲームページ</a></li>
+                    <li><a href="carryit/carryit-challenge.html">チャレンジページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>04.リバーシ（ReversiblePiece）</p>
+                <ul class="sub-list">
+                    <li><a href="reversiblepiece/reversiblepiece.html">ゲームページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>05.タマゴを大事に（EggCatch）</p>
+                <ul class="sub-list">
+                    <li><a href="eggcatch/eggcatch.html">ゲームページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>06.ダンジョン（Dungeon）</p>
+                <ul class="sub-list">
+                    <li><a href="dungeon/dungeon.html">ゲームページ</a></li>
+                    <li><a href="dungeon/dungeon-challenge.html">チャレンジページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>07.宇宙船サターンボイジャー（SaturnVoyager）</p>
+                <ul class="sub-list">
+                    <li><a href="saturnvoyager/saturnvoyager.html">ゲームページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>08.ファンキーブロック（FunkyBlocks）</p>
+                <ul class="sub-list">
+                    <li><a href="funkyblocks/funkyblocks.html">ゲームページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>09.食べ尽くせ！（Chase）</p>
+                <ul class="sub-list">
+                    <li><a href="chase/chase.html">ゲームページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>10.超難度・忍者ジャンパー（Jumper）</p>
+                <ul class="sub-list">
+                    <li><a href="jumper/jumper.html">ゲームページ</a></li>
+                    <li><a href="jumper/jumper-challenge.html">チャレンジページ</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>11.インベーダーを撃ち落とせ！（Shooting）</p>
+                <ul class="sub-list">
+                    <li><a href="shooting/shooting.html">ゲームページ</a></li>
+                    <li><a href="shooting/shooting-challenge.html">チャレンジページ</a></li>
+                </ul>
+            </li>
+            <!-- 
+            <li></li>
+            <li></li>
+            <li></li> -->
+        </ul>
+    </main>
+    <script>
+        document.querySelectorAll('.game-list li p').forEach(p => {
+            p.addEventListener('click', () => {
+                const subList = p.nextElementSibling;
+                if (subList) {
+                    subList.style.display = subList.style.display === 'block' ? 'none' : 'block';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
